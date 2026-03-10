@@ -1,0 +1,19 @@
+# Dependências PHP
+/vendor/
+composer-setup.php
+
+# Configuração com senha (use config.example.php como template)
+/config.php
+
+# Banco de dados JSON (dados pessoais)
+/database/*.json
+/database/uploads/
+
+# IDE / OS
+.vscode/settings.json
+.idea/
+*.DS_Store
+Thumbs.db
+
+# Logs
+*.log

@@ -1,0 +1,332 @@
+/* =============================================================
+   Registro de Gastos — Custom Styles
+   ============================================================= */
+
+body {
+    background-color: #f0f2f5;
+    font-size: 0.92rem;
+}
+
+/* Navbar */
+.navbar {
+    padding: 0.6rem 1rem;
+}
+
+.navbar-brand {
+    font-size: 1.15rem;
+    letter-spacing: 0.01em;
+}
+
+/* Cards do Dashboard */
+.summary-card {
+    border-radius: 14px;
+    border-left-width: 5px !important;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.summary-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+.summary-card.card-clickable {
+    cursor: pointer;
+    user-select: none;
+}
+
+.summary-card.card-clickable:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.13) !important;
+}
+
+.summary-card .card-label {
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #6c757d;
+}
+
+.summary-card .card-value {
+    font-size: 1.6rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.summary-card .card-sub {
+    font-size: 0.78rem;
+    color: #adb5bd;
+    margin-top: 4px;
+}
+
+/* Tabs */
+.nav-tabs .nav-link {
+    font-weight: 500;
+    color: #495057;
+    border-radius: 8px 8px 0 0;
+    padding: 0.55rem 1.2rem;
+}
+
+.nav-tabs .nav-link.active {
+    font-weight: 600;
+}
+
+/* Tabelas */
+.table thead th {
+    font-size: 0.76rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #6c757d;
+    border-bottom: 2px solid #dee2e6;
+    white-space: nowrap;
+}
+
+.table tbody tr {
+    vertical-align: middle;
+}
+
+.table tbody tr:hover {
+    background-color: rgba(13, 110, 253, 0.04);
+}
+
+/* Badges */
+.badge {
+    font-weight: 600;
+    font-size: 0.76rem;
+    padding: 0.38em 0.65em;
+}
+
+/* Cards de seção */
+.section-card {
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.07);
+}
+
+/* Filtros */
+.filter-card {
+    border-radius: 10px;
+    border: 1px solid #e9ecef;
+    background: #fff;
+}
+
+/* Linha vencida (pagar) */
+tr.row-overdue-pagar {
+    background-color: #fff5f5 !important;
+}
+
+tr.row-overdue-pagar td {
+    color: #842029;
+}
+
+/* Linha vencida (receber) */
+tr.row-overdue-receber {
+    background-color: #fffbf0 !important;
+}
+
+/* Botões de ação na tabela */
+.btn-action {
+    padding: 0.2rem 0.5rem;
+    font-size: 0.8rem;
+    line-height: 1.4;
+}
+
+/* Modal */
+.modal-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.modal-title {
+    font-size: 1rem;
+}
+
+/* Toast */
+.toast-container {
+    z-index: 1090;
+}
+
+.toast {
+    min-width: 260px;
+    font-size: 0.875rem;
+}
+
+/* Spinner de carregamento na tabela */
+.loading-row td {
+    padding: 2rem;
+    color: #adb5bd;
+}
+
+/* =============================================================
+   Gastos Variáveis
+   ============================================================= */
+
+/* Ponto colorido de categoria */
+.category-dot {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    vertical-align: middle;
+    flex-shrink: 0;
+}
+
+/* Barra de progresso de categoria */
+.progress {
+    background-color: #f0f0f0;
+}
+
+/* Mini stats cards na aba Gastos */
+#tab-gastos .card.border-0.shadow-sm.text-center {
+    border-radius: 10px;
+    transition: transform 0.12s ease;
+}
+
+#tab-gastos .card.border-0.shadow-sm.text-center:hover {
+    transform: translateY(-2px);
+}
+
+/* Modal de gastos — header laranja suave */
+#gastosModal .modal-header {
+    background: #fff8f0;
+    border-bottom: 1px solid #fde8cc;
+}
+
+/* =============================================================
+   Anexos de Imagem
+   ============================================================= */
+
+/* Zona de drop / upload */
+.attach-dropzone {
+    display: block;
+    text-align: center;
+    padding: 1.4rem 1rem;
+    border: 2px dashed #93bfe8;
+    border-radius: 12px;
+    background: #f0f7ff;
+    transition: background 0.15s ease, border-color 0.15s ease;
+    user-select: none;
+}
+
+.attach-dropzone:hover {
+    background: #deeeff;
+    border-color: #0d6efd;
+}
+
+.attach-dropzone.dragover {
+    background: #cde4ff;
+    border-color: #0a58ca;
+}
+
+/* Thumbnail */
+.attach-thumb {
+    transition: opacity 0.15s ease;
+}
+
+.attach-thumb:hover {
+    opacity: 0.9;
+}
+
+.attach-thumb img {
+    transition: transform 0.2s ease;
+}
+
+.attach-thumb:hover img {
+    transform: scale(1.04);
+}
+
+/* =============================================================
+   Responsividade — Smartphone (< 576px)
+   ============================================================= */
+@media (max-width: 575.98px) {
+
+    /* Padding geral reduzido */
+    .container-fluid {
+        padding-left: 0.75rem !important;
+        padding-right: 0.75rem !important;
+    }
+
+    /* Abas: ícone + texto menor, sem overflow */
+    .nav-tabs .nav-link {
+        font-size: 0.78rem;
+        padding: 0.45rem 0.6rem;
+    }
+
+    .nav-tabs .nav-link i {
+        display: none; /* esconde ícone para ganhar espaço */
+    }
+
+    /* Cards do dashboard em 2 colunas */
+    .summary-card .card-value {
+        font-size: 1.2rem;
+    }
+
+    .summary-card .card-label {
+        font-size: 0.68rem;
+    }
+
+    /* Botão "Nova Conta" menor */
+    #btn-nova-conta-pagar,
+    #btn-nova-conta-receber {
+        font-size: 0.82rem;
+        padding: 0.35rem 0.7rem;
+    }
+
+    /* Filtros: empilhados em coluna única */
+    .filter-card .row {
+        flex-direction: column;
+    }
+
+    .filter-card .col-md-3,
+    .filter-card .col-md-2,
+    .filter-card .col-md-auto {
+        width: 100%;
+    }
+
+    /* Tabela: scroll horizontal + fonte menor */
+    .table-responsive {
+        font-size: 0.8rem;
+    }
+
+    /* Oculta colunas menos críticas em mobile */
+    .table thead th:nth-child(2),  /* Categoria */
+    .table tbody td:nth-child(2),
+    .table thead th:nth-child(5),  /* Data pagamento/recebimento */
+    .table tbody td:nth-child(5) {
+        display: none;
+    }
+
+    /* Botões de ação na tabela: só ícone */
+    .btn-action {
+        padding: 0.25rem 0.4rem;
+        font-size: 0.75rem;
+    }
+
+    /* Modal: tela cheia em mobile */
+    .modal-dialog {
+        margin: 0;
+        max-width: 100%;
+        height: 100%;
+    }
+
+    .modal-content {
+        height: 100%;
+        border-radius: 0;
+    }
+
+    .modal-body {
+        overflow-y: auto;
+    }
+
+    /* Toast mais compacto */
+    .toast {
+        min-width: 200px;
+        font-size: 0.82rem;
+    }
+
+    /* Título de seção menor */
+    h5.fw-bold {
+        font-size: 0.95rem;
+    }
+}

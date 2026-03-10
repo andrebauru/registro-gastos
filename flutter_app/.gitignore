@@ -1,0 +1,10 @@
+# Folders
+.dart_tool/
+.packages
+.pub/
+build/
+
+# Files
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock

@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(composer install:*)",
+      "Bash(where:*)",
+      "Bash(/c/PHP/php.exe:*)",
+      "Bash(curl:*)",
+      "WebSearch",
+      "Bash(php:*)"
+    ]
+  }
+}

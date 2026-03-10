@@ -1,0 +1,16 @@
+{
+    "name": "registro-gastos/app",
+    "description": "Sistema de gestão financeira - Contas a Pagar e Receber",
+    "type": "project",
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}
